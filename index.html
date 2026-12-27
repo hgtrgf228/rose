@@ -11,22 +11,12 @@
 </head>
 <body>
 <main class="scene">
-  <div class="top">для тебя :)</div>
-  <canvas id="rose" aria-label="Анимированная красная роза"></canvas>
-  <div class="glow"></div>
+  <div class="title"><span id="typed"></span><span class="cursor">|</span></div>
+  <canvas id="rose" aria-label="Анимированная роза из букв"></canvas>
   <section class="terminal" aria-hidden="true">
-    <div class="termbar"><i></i><i></i><i></i><span>rose.py — running</span><b>×</b></div>
-    <pre><span class="muted">01</span> <em>import</em> numpy <em>as</em> np
-<span class="muted">02</span> <em>import</em> math
-<span class="muted">03</span>
-<span class="muted">04</span> <em>def</em> <strong>make_a_little_magic</strong>():
-<span class="muted">05</span>     <em>for</em> petal <em>in</em> rose:
-<span class="muted">06</span>         petal.glow = <span class="str">"red"</span>
-<span class="muted">07</span>         petal.float()
-<span class="muted">08</span>
-<span class="muted">09</span> <strong>make_a_little_magic</strong>() <span class="cursor">▌</span></pre>
+    <div class="termbar"><i></i><i></i><i></i><span>bloom.py — main()</span><b>×</b></div>
+    <div class="codebox"><pre id="code"></pre></div>
   </section>
-  <div class="hint">нажми на экран ✦</div>
 </main>
 <script src="script.js"></script>
 </body>
